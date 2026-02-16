@@ -4,7 +4,7 @@ import { ArrowButton } from './ArrowButton';
 import { createElement, useState } from 'react';
 
 const meta: Meta<typeof ArrowButton> = {
-	component: ArrowButton,
+	component: ArrowButton
 };
 
 export default meta;
